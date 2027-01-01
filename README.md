@@ -4,9 +4,9 @@
 
 ## 執行方式
 
-`bash
+```bash
 python bee_game.py
-`
+```
 
 - 需求：Python 3.x（Windows 環境可完整啟用 winsound 8-bit 合成音效）
 
