@@ -4,7 +4,7 @@
 
 ## 執行方式
 
-`bash
+`bash
 python bee_game.py
 `
 
