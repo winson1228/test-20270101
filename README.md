@@ -1,10 +1,10 @@
 # 小蜜蜂 × 雷電（Bee Defender - Raiden Eagle Edition）
 
-使用 **純 Python 標準庫**（	kinter + winsound）製作的街機射擊遊戲，結合經典小蜜蜂隊形俯衝玩法與雷電風格視覺特效，免安裝任何額外套件即可直接遊玩。
+使用 **純 Python 標準庫**（tkinter + winsound）製作的街機射擊遊戲，結合經典小蜜蜂隊形俯衝玩法與雷電風格視覺特效，免安裝任何額外套件即可直接遊玩。
 
 ## 執行方式
 
-`ash
+`bash
 python bee_game.py
 `
 
@@ -26,7 +26,8 @@ python bee_game.py
 ## 遊戲特色
 
 - **客製戰機與老鷹敵群**：銀白冰藍水晶機甲戰機（player_ship_*.png）、發光雙幀振翅老鷹敵人（eagle_*.png）與高空偏移投影（*_shadow*.png）
-- **雷電風格捲動城市背景**：無縫垂直捲動的歐洲紅瓦屋頂與街道地圖（aiden_bg.png）
+- **雷電風格捲動城市背景**：無縫垂直捲動的歐洲紅瓦屋頂與街道地圖（
+aiden_bg.png）
 - **武器與道具系統**：
   - P：解鎖 **四向散射＋紫電追蹤雷射**（10 秒，自動鎖定最近敵人）
   - S：能量護盾
@@ -39,4 +40,5 @@ python bee_game.py
 - ee_game.py：主程式
 - player_ship_0.png / player_ship_1.png / player_life.png / player_shadow.png：主角戰機素材
 - eagle_*.png / eagle_shadow_*.png：老鷹敵人與陰影素材
-- aiden_bg.png：捲動城市背景圖
+- 
+aiden_bg.png：捲動城市背景圖
